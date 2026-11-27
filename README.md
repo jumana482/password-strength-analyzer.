@@ -2,7 +2,7 @@
 
 ![Password Strength Analyzer Output](output.png)
 
-Python Password Strength Analyzer
+Password Strength Analyzer
 
 A Python-based command-line application that analyzes password strength using length, unique characters, entropy, and password patterns. It calculates a strength score and provides a clear verdict to help users understand password security.
 
