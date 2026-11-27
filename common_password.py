@@ -1,0 +1,13 @@
+
+COMMON_PASSWORDS = [
+    "123456",
+    "password",
+    "123456789",
+    "12345678",
+    "12345",
+    "qwerty",
+    "abc123",
+    "password123",
+    "admin",
+    "welcome"
+]
